@@ -21,6 +21,9 @@
 #rpw-links table.rpw-links th:nth-child(5) { width: 90px; }
 #rpw-links table.rpw-links th:nth-child(6) { width: 84px; }
 #rpw-links .rpw-row-actions { white-space: nowrap; }
+/* Keep Test and the remove button in view while the table scrolls sideways: the last column
+   sticks to the inline end (right in LTR, left in RTL). The background hides what scrolls under it. */
+#rpw-links table.rpw-links th:last-child, #rpw-links table.rpw-links .rpw-row-actions { position: sticky; inset-inline-end: 0; z-index: 1; background: #fff; }
 .rpw-preview { border-inline-start: 4px solid #00a32a; background: #f6f7f7; padding: 8px 12px; margin: 8px 0; max-width: 760px; }
 .rpw-preview.rpw-preview-bad { border-inline-start-color: #d63638; }
 .rpw-preview strong { display: block; direction: ltr; text-align: start; word-break: break-all; font-weight: 600; }
